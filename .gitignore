@@ -1,0 +1,39 @@
+# Entornos virtuales
+env/
+envMOS/
+venv/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+*.ipynb_convert/
+
+# Configuración de entorno
+*.env
+.envrc
+
+# Archivos de logs
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación temporales
+*.out
+*.o
+
+# Archivos de bases de datos locales
+*.sqlite3
+
+# Archivos de IDEs/editores
+.vscode/
+.idea/
+*.swp
